@@ -1,5 +1,5 @@
 <script setup>
-// 07 聯絡：整頁的收尾。信箱與電話直接寫出來可以選取，底部一個巨大的 ZZ 描邊只露上半
+// 06 聯絡：整頁的收尾。信箱與電話直接寫出來可以選取，底部一個巨大的 ZZ 描邊只露上半
 const year = new Date().getFullYear()
 const contacts = [
   { k: "Mail", v: "zerozone@mail.grokbot.com", href: "mailto:zerozone@mail.grokbot.com" },
@@ -13,7 +13,7 @@ const contacts = [
 <template lang="pug">
 footer.contact#contact
   .contact-head
-    span.sec-idx 07
+    span.sec-idx 06
     h2 Contact
   .contact-grid
     p.contact-big 聯絡
