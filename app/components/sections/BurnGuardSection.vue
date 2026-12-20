@@ -12,7 +12,7 @@ const tiers = [
     period: "/ month",
     desc: "Starter monitoring, basic budget cap and email alerts.",
     cta: "Get Started Free",
-    href: "https://burndguard.apps.grok.bot",
+    href: "https://burnguard.zerozone.dev",
   },
   {
     name: "Pro",
@@ -34,7 +34,7 @@ const tiers = [
 </script>
 
 <template lang="pug">
-section.burndguard#burndguard
+section.burnguard#burnguard
   .sec-head
     span.sec-idx 04
     h2 BurnGuard
@@ -57,7 +57,7 @@ section.burndguard#burndguard
 </template>
 
 <style lang="stylus" scoped>
-.burndguard
+.burnguard
   max-width 78rem
   margin 0 auto
   padding 6rem outlineSpace 9rem
@@ -191,7 +191,7 @@ section.burndguard#burndguard
     padding-block .55em
 
 @media (max-width: breakMobile)
-  .burndguard
+  .burnguard
     padding-block 4rem 6rem
   .bg-features li
     grid-template-columns 1fr

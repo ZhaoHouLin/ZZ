@@ -7,7 +7,7 @@ const sections = [
   { id: "about", no: "01", label: "About" },
   { id: "resume", no: "02", label: "Resume" },
   { id: "lab", no: "03", label: "Lab" },
-  { id: "burndguard", no: "04", label: "BurnGuard" },
+  { id: "burnguard", no: "04", label: "BurnGuard" },
   { id: "works", no: "05", label: "Early Works" },
   { id: "mountain", no: "06", label: "Mountain" },
   { id: "contact", no: "07", label: "Contact" },
