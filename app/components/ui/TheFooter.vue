@@ -1,8 +1,8 @@
 <script setup>
-// 06 聯絡：整頁的收尾（docs/LOGO-REDESIGN.md 整頁構圖 06）。信箱與電話直接寫出來可以選取，底部一個巨大的 ZZ 描邊只露上半
+// 07 聯絡：整頁的收尾。信箱與電話直接寫出來可以選取，底部一個巨大的 ZZ 描邊只露上半
 const year = new Date().getFullYear()
 const contacts = [
-  { k: "Mail", v: "rodes5292@gmail.com", href: "mailto:rodes5292@gmail.com" },
+  { k: "Mail", v: "zerozone@mail.grokbot.com", href: "mailto:zerozone@mail.grokbot.com" },
   { k: "Phone", v: "+886 906-822-708", href: "tel:+886906822708" },
   { k: "GitHub", v: "ZhaoHouLin", href: "https://github.com/ZhaoHouLin", ext: true },
   { k: "CodePen", v: "rodes", href: "https://codepen.io/rodes", ext: true },
@@ -13,7 +13,7 @@ const contacts = [
 <template lang="pug">
 footer.contact#contact
   .contact-head
-    span.sec-idx 06
+    span.sec-idx 07
     h2 Contact
   .contact-grid
     p.contact-big 聯絡
@@ -21,6 +21,10 @@ footer.contact#contact
       li(v-for="c in contacts" :key="c.k")
         span.contact-k {{ c.k }}
         a.contact-v(:href="c.href" :target="c.ext ? '_blank' : null" :rel="c.ext ? 'noopener' : null") {{ c.v }}
+  nav.contact-legal(aria-label="Legal and support")
+    NuxtLink(to="/privacy") Privacy Policy
+    NuxtLink(to="/terms") Terms of Service
+    a(href="mailto:zerozone@mail.grokbot.com") zerozone@mail.grokbot.com
   p.contact-copy © {{ year }} · ZhaoHou Lin · Nuxt 4 + GSAP
   .contact-mark(aria-hidden="true")
     ZzMark(:stroke="3")
@@ -33,7 +37,7 @@ footer.contact#contact
   overflow hidden
   padding 6rem 0 0
   border-top 1px solid colorLine
-.contact-head, .contact-grid, .contact-copy
+.contact-head, .contact-grid, .contact-legal, .contact-copy
   width calc(100% - 2.8rem)
   max-width calc(78rem - 2.8rem)
   margin-inline auto
@@ -77,6 +81,23 @@ footer.contact#contact
     &:hover
       text-decoration-color colorSecondary
 
+.contact-legal
+  display flex
+  flex-wrap wrap
+  gap .8rem 1.6rem
+  margin-top 2.4rem
+  a
+    font-weight 700
+    letter-spacing .04em
+    text-decoration underline
+    text-decoration-thickness 1px
+    text-underline-offset .3em
+    text-decoration-color colorMuted
+    overflow-wrap anywhere
+    transition text-decoration-color .2s ease
+    &:hover
+      text-decoration-color colorSecondary
+
 // 一面牆：ZZ 放大到約 62% 視窗寬，從頁尾底部冒出來，露出上橫、第一道斜筆與中橫（筆畫從方框 22.5% 開始）
 .contact-mark
   position relative
@@ -92,7 +113,7 @@ footer.contact#contact
     height 62vw
 
 .contact-copy
-  margin-top 4rem
+  margin-top 2.4rem
   font-size .78rem
   letter-spacing .06em
   color colorMuted
@@ -106,6 +127,11 @@ footer.contact#contact
   .contact-list li
     grid-template-columns 7rem minmax(0, 1fr)
     gap .8rem
+  .contact-legal a
+    padding .45rem 0
+    min-height 2.75rem
+    display inline-flex
+    align-items center
   // 手機上放大到 1.5 倍視窗寬，露出上橫與第一道斜筆才讀得出是字
   .contact-mark
     height 66vw

@@ -61,6 +61,7 @@ onUnmounted(() => ctx?.revert())
   IntroSection
   ResumeSection
   LabSection
+  BurnGuardSection
   WorksSection
   MountainSection
   SideIndex

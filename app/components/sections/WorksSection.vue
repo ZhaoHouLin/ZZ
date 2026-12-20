@@ -37,7 +37,7 @@ onUnmounted(() => ctx?.revert())
 <template lang="pug">
 section.works#works(ref="root")
   .sec-head
-    span.sec-idx 04
+    span.sec-idx 05
     h2 Early Works
     span.works-archive Archive 2020–2022
   .works-grid

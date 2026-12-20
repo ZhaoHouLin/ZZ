@@ -1,5 +1,5 @@
 <script setup>
-// 右側索引：七塊小標籤牌 00～06，目前所在區反白；在白紙 hero 上換成黑框版本。手機只剩一條進度線
+// 右側索引：八塊小標籤牌 00～07，目前所在區反白；在白紙 hero 上換成黑框版本。手機只剩一條進度線
 const { gsap, ScrollTrigger } = useGsap()
 
 const sections = [
@@ -7,9 +7,10 @@ const sections = [
   { id: "about", no: "01", label: "About" },
   { id: "resume", no: "02", label: "Resume" },
   { id: "lab", no: "03", label: "Lab" },
-  { id: "works", no: "04", label: "Early Works" },
-  { id: "mountain", no: "05", label: "Mountain" },
-  { id: "contact", no: "06", label: "Contact" },
+  { id: "burndguard", no: "04", label: "BurnGuard" },
+  { id: "works", no: "05", label: "Early Works" },
+  { id: "mountain", no: "06", label: "Mountain" },
+  { id: "contact", no: "07", label: "Contact" },
 ]
 
 const active = ref("top")

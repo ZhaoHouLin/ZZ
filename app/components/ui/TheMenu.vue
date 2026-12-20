@@ -7,7 +7,7 @@ const links = [
   { href: "https://github.com/ZhaoHouLin", label: "GitHub", idx: "02", external: true },
   { href: "https://codepen.io/rodes", label: "CodePen", idx: "03", external: true },
   { href: "https://www.facebook.com/ZhaoHouLin", label: "Facebook", idx: "04", external: true },
-  { href: "mailto:rodes5292@gmail.com", label: "Mail", idx: "05", external: false },
+  { href: "mailto:zerozone@mail.grokbot.com", label: "Mail", idx: "05", external: false },
 ]
 
 const open = useState("menuOpen", () => false)

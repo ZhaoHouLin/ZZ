@@ -30,7 +30,7 @@ section.mountain#mountain(ref="root")
   img.mtn-photo(:src="photoSrc" alt="站在山頂岩石上眺望整片綠色山谷的林炤后" loading="lazy")
   .mtn-shade(aria-hidden="true")
   .mtn-head
-    span.sec-idx 05
+    span.sec-idx 06
     h2 Mountain
   h2.mtn-motto 我命由我不由天
   p.mtn-note 2025 · 考照時的體會
