@@ -56,7 +56,7 @@ export default defineNuxtConfig({
   },
   nitro: {
     prerender: {
-      routes: ["/", "/portfolio", "/favorite"],
+      routes: ["/", "/portfolio", "/favorite", "/privacy", "/terms"],
       crawlLinks: true,
     },
   },
