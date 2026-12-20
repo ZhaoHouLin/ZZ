@@ -25,10 +25,10 @@ app/
   assets/global.styl       # 全站樣式、自架字型
   assets/fonts/            # Big Shoulders Display、Martian Mono、Noto Sans TC 子集（自架；中文子集由 scripts/subset-font.mjs 產生）
   components/
-    sections/              # 一頁式的區塊，依順序：Hero(00) / Intro(01 About) / Resume(02) / Lab(03) / BurnGuard(04) / Works(05 早期作品) / Mountain(06)
+    sections/              # 一頁式的區塊，依順序：Hero(00) / Intro(01 About) / Resume(02) / Lab(03) / Works(04 早期作品) / Mountain(05)
     hero/                  # ZzMark（ZZ logo，一筆到底的兩個 Z）、ScrambleText（名字亂碼切換）
     fx/                    # TheCursor、CursorGlow、TheNoise
-    ui/                    # TheMenu（漢堡）、SideIndex（右側索引 00～07）、BackToTop、TheFooter（07 聯絡）、PenModal、LegalDoc
+    ui/                    # TheMenu（漢堡：Products / Guides 等對外連結）、SideIndex（右側索引 00～06）、BackToTop、TheFooter（06 聯絡）、PenModal、LegalDoc
   composables/
     useGsap.js             # gsap + ScrollTrigger / ScrollTo / SplitText，統一從這裡拿
   data/github.json         # GitHub 專案
